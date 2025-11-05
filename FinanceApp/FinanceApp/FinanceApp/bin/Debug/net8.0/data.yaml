@@ -1,0 +1,49 @@
+Accs:
+- Id: 1
+  Name: Основной
+  Bal: 57500
+- Id: 2
+  Name: Сберег
+  Bal: 51000
+Cats:
+- Id: 1
+  Type: Exp
+  Name: Кафе
+- Id: 2
+  Type: Exp
+  Name: Здоровье
+- Id: 3
+  Type: Inc
+  Name: Зарплата
+- Id: 4
+  Type: Inc
+  Name: Кэшбэк
+Ops:
+- Id: 1
+  Type: Inc
+  AccId: 1
+  Amt: 50000
+  Dt: 2025-10-26T09:02:15.4960073+03:00
+  Desc: ЗП Oct
+  CatId: 3
+- Id: 2
+  Type: Exp
+  AccId: 1
+  Amt: 500
+  Dt: 2025-10-31T09:02:15.5045131+03:00
+  Desc: Кофе
+  CatId: 1
+- Id: 3
+  Type: Exp
+  AccId: 1
+  Amt: 2000
+  Dt: 2025-11-02T09:02:15.5047480+03:00
+  Desc: Аптека
+  CatId: 2
+- Id: 4
+  Type: Inc
+  AccId: 2
+  Amt: 1000
+  Dt: 2025-11-03T09:02:15.5048495+03:00
+  Desc: Кэшбэк
+  CatId: 4
